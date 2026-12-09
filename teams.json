@@ -43,5 +43,10 @@
     "name": "BeeMaster<3",
     "repo": "https://github.com/KrotNik/nikita-bot",
     "members": ["Nikita"]
+  },
+  {
+    "name": "Swarm of One",
+    "repo": "https://github.com/lsurco-t/swarm-of-one",
+    "members": ["lsurco-t"]
   }
 ]
